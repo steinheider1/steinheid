@@ -1,0 +1,5 @@
+*.dat binary
+*.pck binary
+*.apk binary
+*.zip binary
+stand.json -text
