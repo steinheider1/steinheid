@@ -10,6 +10,10 @@ Ein kleines Open-World-Spiel rund um Steinheid im Thüringer Wald: zu Fuß, mit 
 
 Beim ersten Start holt sich das Spiel die Spieldaten selbst (PC rund 470 MB, Handy rund 325 MB). Danach sucht es bei jedem Start von allein nach kleinen Updates.
 
+## Online
+
+Auf dem Titelbild einen Namen eingeben und "Online spielen" wählen. Alle sind in derselben Welt, mit gleicher Uhrzeit und gleichem Wetter. Reden geht mit gedrückter Taste und nur bis 25 Meter, in der Arena hört das eigene Team mit. Gespräche werden nicht aufgezeichnet. Wer stört, lässt sich im Menü unter Online stumm schalten.
+
 ## Rechte
 
 Das Spiel darf geladen und gespielt werden. Alle übrigen Rechte bleiben beim Ersteller. Für die Teile anderer gelten deren eigene Lizenzen:
