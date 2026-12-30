@@ -80,17 +80,18 @@ WantedBy=multi-user.target
 N
 cat > /usr/local/bin/steinheid <<'N'
 #!/bin/bash
-# kleine Helfer:  sudo steinheid status | passwort | schluessel | neustart | log | weg
+# kleine Helfer:  sudo steinheid status | spieler | passwort | schluessel | neustart | log | weg
 P=/usr/local/lib/steinheid/steinheid-server; D=/var/lib/steinheid
 [ "$(id -u)" = 0 ] || { echo "Bitte mit sudo davor: sudo steinheid $1"; exit 1; }
 case "${1:-status}" in
   status) systemctl is-active --quiet steinheid && echo "Server laeuft." || echo "Server laeuft NICHT."; journalctl -u steinheid -n 5 --no-pager -o cat; systemctl is-active --quiet pihole-FTL && echo "Pi-hole laeuft." || echo "Pi-hole: nicht gefunden oder aus.";;
+  spieler) $P -daten $D -spieler;;
   passwort) echo "Beim Tippen siehst du nichts, das ist richtig so."; trap 'stty echo' EXIT; stty -echo; $P -daten $D -passwort; stty echo; chown steinheid:steinheid $D/leiter.txt 2>/dev/null || true;;
   schluessel) echo "Diese Zeile kopieren und an Claude schicken (sie ist nicht geheim):"; echo; grep -v -- '-----' $D/oeffentlich.txt | tr -d '\n'; echo;;
   neustart) systemctl restart steinheid; sleep 1; exec "$0" status;;
   log) journalctl -u steinheid -n 40 --no-pager -o cat;;
   weg) systemctl disable --now steinheid; nft delete table inet steinheid 2>/dev/null; rm -rf /etc/systemd/system/steinheid.service /usr/local/lib/steinheid /usr/local/bin/steinheid; systemctl daemon-reload; echo "Server entfernt. Passwort und Sperrliste liegen noch in $D.";;
-  *) echo "sudo steinheid status | passwort | schluessel | neustart | log | weg";;
+  *) echo "sudo steinheid status | spieler | passwort | schluessel | neustart | log | weg";;
 esac
 N
 chmod 755 /usr/local/bin/steinheid
@@ -101,6 +102,6 @@ if [ -n "$(systemctl list-unit-files 'pihole-FTL*' --no-legend 2>/dev/null)" ]; 
   if systemctl is-active --quiet pihole-FTL; then echo "     Pi-hole laeuft weiter."; else echo "     ACHTUNG: Pi-hole laeuft gerade nicht."; fi
 fi
 echo; echo "FERTIG. Der Steinheid-Server laeuft auf Port $PORT (UDP)."
-echo "Als Naechstes dein Admin-Passwort festlegen:   sudo steinheid passwort"
+if [ -s /var/lib/steinheid/leiter.txt ]; then echo "Dein Admin-Passwort gilt weiter."; else echo "Als Naechstes dein Admin-Passwort festlegen:   sudo steinheid passwort"; fi
 exit 0
 }

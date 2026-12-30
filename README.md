@@ -12,7 +12,7 @@ Beim ersten Start holt sich das Spiel die Spieldaten selbst (PC rund 470 MB, Han
 
 ## Online
 
-Auf dem Titelbild einen Namen eingeben und "Online spielen" wählen. Alle sind in derselben Welt, mit gleicher Uhrzeit und gleichem Wetter. Reden geht mit gedrückter Taste und nur bis 25 Meter, in der Arena hört das eigene Team mit. Gespräche werden nicht aufgezeichnet. Wer stört, lässt sich im Menü unter Online stumm schalten.
+Auf dem Titelbild einen Namen eingeben und "Online spielen" wählen. Alle sind in derselben Welt, mit gleicher Uhrzeit und gleichem Wetter. Reden geht mit gedrückter Taste und nur bis 25 Meter, in der Arena hört das eigene Team mit. Gespräche werden nicht aufgezeichnet. Der Server zählt nur, wie viele verschiedene Geräte schon da waren, anhand einer Zufallsnummer und ohne Namen oder Adresse zu speichern. Wer stört, lässt sich im Menü unter Online stumm schalten.
 
 ## Rechte
 
