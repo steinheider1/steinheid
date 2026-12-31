@@ -12,7 +12,7 @@ Beim ersten Start holt sich das Spiel die Spieldaten selbst (PC rund 470 MB, Han
 
 ## Online
 
-Auf dem Titelbild einen Namen eingeben und "Online spielen" wählen. Alle sind in derselben Welt, mit gleicher Uhrzeit und gleichem Wetter. Reden geht mit gedrückter Taste und nur bis 25 Meter, in der Arena hört das eigene Team mit. Gespräche werden nicht aufgezeichnet. Der Server zählt nur, wie viele verschiedene Geräte schon da waren, anhand einer Zufallsnummer und ohne Namen oder Adresse zu speichern. Wer stört, lässt sich im Menü unter Online stumm schalten.
+Auf dem Titelbild einen Namen eingeben und "Online spielen" wählen. Alle sind in derselben Welt, mit gleicher Uhrzeit und gleichem Wetter. Reden geht mit gedrückter Taste und nur bis 25 Meter, in der Arena hört das eigene Team mit. Gespräche werden nicht aufgezeichnet. Der Server zählt nur, wie viele verschiedene Geräte schon da waren, anhand einer Zufallsnummer und ohne Namen oder Adresse zu speichern. Für die Bestenliste der Tricks merkt er sich je Gerät den gewählten Spielernamen und den besten Wert. Wer stört, lässt sich im Menü unter Online stumm schalten.
 
 ## Rechte
 
@@ -25,7 +25,9 @@ Das Spiel darf geladen und gespielt werden. Alle übrigen Rechte bleiben beim Er
 - Menschen und Bewegungen: Adobe Mixamo
 - Motorengeräusch „motorcycle sprint“: Anton, freesound.org/s/7917 (CC BY 4.0, bearbeitet)
 - Musik: Pixabay (Rizzlas, DreamsMaker, Freccero, AtlasAudio, Monume, prettyjohn1, FreeMusicForVideo, Ribhav Agrawal, 331Music)
-- Texturen: Poly Haven (CC0), Bäume: EZ-Tree von Daniel Greenheck (MIT)
+- Texturen, Einrichtung und Funkgerät im Bunker: Poly Haven (CC0)
+- Handschrift: Caveat von Impallari Type (SIL Open Font License, siehe lizenzen/)
+- Bäume: EZ-Tree von Daniel Greenheck (MIT)
 - Engine: Godot (MIT)
 
 Die vollständige Liste steht im Spiel unter Einstellungen, Info.
