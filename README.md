@@ -66,7 +66,7 @@ Auf dem Titelbild einen Namen eingeben und „Online spielen“ wählen. Alle si
 
 Reden geht mit gedrückter Taste. Man hört dich im Umkreis von 25 Metern, in der Arena im ganzen Team, in deiner Gruppe und über das Funkgerät auch weiter weg. Wer stört, lässt sich im Menü stumm schalten.
 
-**Was gespeichert wird:** Gespräche werden nicht aufgezeichnet. Der Server zählt, wie viele verschiedene Geräte schon da waren, anhand einer Zufallsnummer. Für die Bestenlisten merkt er sich den gewählten Spielernamen und die Werte. Geht jemand online, kann der Entwickler eine Nachricht aufs Handy bekommen; dafür geht der Spielername über den Dienst ntfy.sh. Wer einen Fehler meldet, schickt Text, Spielername, Version, Gerät, Ort im Spiel und Auftrag mit. Das liest nur der Entwickler. Wer seinen Spielstand auf ein anderes Gerät überträgt, legt ihn dafür höchstens zehn Minuten auf dem Server ab. Danach ist er dort gelöscht.
+**Was gespeichert wird:** Gespräche werden nicht aufgezeichnet. Der Server zählt, wie viele verschiedene Geräte schon da waren, anhand einer Zufallsnummer. Für die Bestenlisten merkt er sich den gewählten Spielernamen und die Werte. Geht jemand online, kann der Entwickler eine Nachricht aufs Handy bekommen; dafür geht der Spielername über den Dienst ntfy.sh. Wer einen Fehler meldet, schickt Text, Spielername, Version, Gerät, Ort im Spiel und Auftrag mit. Das liest nur der Entwickler. Wer Handy und PC verbindet, speichert seinen Spielstand zusätzlich auf dem Server, damit beide denselben haben. Dazu gehören Geld, Fortschritt, Bestwerte und der Spielername. Nach 400 Tagen ohne Nutzung wird er dort gelöscht.
 
 ## Rechte
 
